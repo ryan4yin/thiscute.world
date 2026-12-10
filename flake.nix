@@ -2,9 +2,9 @@
   description = "A Nix-flake-based Hugo blog development environment";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     flake-utils.url = "github:numtide/flake-utils";
-    pre-commit-hooks.url = "github:cachix/pre-commit-hooks.nix";
+    git-hooks.url = "github:cachix/git-hooks.nix";
   };
 
   outputs =
@@ -12,7 +12,7 @@
       self,
       nixpkgs,
       flake-utils,
-      pre-commit-hooks,
+      git-hooks,
       ...
     }:
     flake-utils.lib.eachDefaultSystem (
@@ -22,10 +22,10 @@
       in
       {
         checks = {
-          pre-commit-check = pre-commit-hooks.lib.${system}.run {
+          pre-commit-check = git-hooks.lib.${system}.run {
             src = ./.;
             hooks = {
-              nixfmt-rfc-style = {
+              nixfmt = {
                 enable = true;
                 settings.width = 100;
               };
@@ -57,6 +57,7 @@
 
               # Hugo blog
               hugo
+              dart-sass # the DoIt theme compiles SCSS with Dart Sass
               nodejs
 
               # Nix-related
