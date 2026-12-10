@@ -149,6 +149,8 @@ def main():
     if not args.stats_only:
         # 调整 posts 文件夹结构
         restructure_posts(posts)
+        # 文章已被移动，需要重新获取路径
+        posts = get_all_posts()
 
     # 生成按月计数的文章统计数据，用于绘制图表
     gen_posts_count_by_month(posts)
