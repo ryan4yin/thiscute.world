@@ -21,6 +21,51 @@ comment:
 
 全部历史记录：[/history](/history/)
 
+### 2026-12-20
+
+{{<figure src="/images/now-2026/IMG20261220122235.webp" title="家里难得下一次雪，吊脚楼山上雪景" width="80%">}}
+
+### 2026-12-19
+
+{{<figure src="/images/now-2026/IMG20261219115827.webp" title="下雪了，渠渡庙后山的霜冻山路" width="80%">}}
+{{<figure src="/images/now-2026/IMG20261219120656.webp" title="后山雾凇" width="80%">}}
+
+### 2026-12-17
+
+- 爬我家后山，从旧时渠渡庙的地方往上爬，上面风景也不错啊。
+
+### 2026-12-12
+
+- 堂弟给介绍了个她的女同学，第一次相亲。约了一起爬云山，整体体验还挺不错的。
+  - 是位经济比较独立的女生，性格也不错。不过跟她有点聊不太来，也没啥共同兴趣爱好，人也不漂亮，后面还是给她发好人卡了（
+
+{{<figure src="/images/now-2026/mmexport1797147832869.webp" title="云山顶的风景，底下山脉若隐若现" width="80%">}}
+
+### 2026-12-06
+
+- 飞到长沙找老朋友吃了个饭，被招待的很好，聊了很多。吃好喝好，当天晚上回了老家。
+  - 但他念念不忘想要我投资他的跨境电商生意... 而且可能当老板的人辛苦吧，知道我的工作事少钱多后还眼红了，再加上性格、经历都跟我有点不契合，甚至随便跟他说两句话他都觉得我在开黄腔... 回家几天后还是跟他说不投资他生意了，人我也给拉黑了。
+
+### 2026-12-05
+
+- 爬山，跟 wd aspirin 还有他们的朋友们一起又爬了一遍上天竺，不过是爬的另一个方向。
+
+{{<figure src="/images/now-2026/IMG20261205124134.webp" title="出发前一起干午饭" width="80%">}}
+{{<figure src="/images/now-2026/IMG20261205132452.webp" title="公交站台这里，风景很美" width="80%">}}
+{{<figure src="/images/now-2026/IMG20261205141707.webp" title="观音第一灵感道场" width="80%">}}
+{{<figure src="/images/now-2026/IMG20261205142012.webp" title="寺庙红枫" width="80%">}}
+{{<figure src="/images/now-2026/IMG20261205142207.webp" title="林间小径" width="80%">}}
+
+### 2026-12-04
+
+- 跟 @Alizestl 还有 @Asuka109 约了在杭州山上喝茶上班，一直聊到天黑，很爽！
+
+{{<figure src="/images/now-2026/IMG20261204143132.webp" title="茶舍 - 泰酷辣" width="80%">}}
+{{<figure src="/images/now-2026/IMG_20261204_200253.webp" title="刚到山上，风景不错，下面是茶园" width="80%">}}
+{{<figure src="/images/now-2026/IMG_20261204_200314.webp" title="喝茶" width="80%">}}
+{{<figure src="/images/now-2026/IMG_20261204_200323.webp" title="喝茶上班" width="80%">}}
+{{<figure src="/images/now-2026/IMG20261204172120.webp" title="一直聊到天黑" width="80%">}}
+
 ### 2026-12-03
 
 - 上班
@@ -31,6 +76,9 @@ comment:
 - 上班
 - 第一次在杭州游泳，1km 用时 28 分钟。几个月没游过了，游得非常爽！
 
+{{<figure src="/images/now-2026/IMG20261202133616.webp" title="第一次在杭州游泳" width="80%">}}
+{{<figure src="/images/now-2026/Screenshot_2026-12-02-14-42-10-69_0cff45edee0ceaeb86080be626404b6d.webp" title="很久没游了，25m 泳池，1km 蛙泳，用了 28 分多钟" width="50%">}}
+
 ### 2026-12-01
 
 - 上班，晚上继续跟 Aspirin dihe 下馆子，瞎聊。
@@ -39,21 +87,41 @@ comment:
 
 - 跟在杭州的 leader 一起约了在星巴克干活，线下搞定一些麻烦事。然后晚上一起吃了牛肉火锅，也聊了非常多各种话题。
 
+{{<figure src="/images/now-2026/IMG20261130010325.webp" title="吃完饭回去路上，凌晨 1 点还在摆摊啊" width="80%">}}
+
 ### 2026-11-29
 
 - 跑到上海跟 Chever 还有盐粒一起干了个晚饭，聊了 AI 发展带来的影响，后续会如何发展，效率提升能带来什么，有啥好的坏的影响，等等。聊得非常开心！
+
+{{<figure src="/images/now-2026/IMG20261129152732.webp" title="在杭州去上海的高铁上" width="80%">}}
+{{<figure src="/images/now-2026/mmexport1795963550535.webp" title="台州菜 - 甜口的" width="80%">}}
 
 ### 2026-11-28
 
 - 六个人组队，一起爬了杭州上天竺，经过很多茶园，体验很好。
 
+{{<figure src="/images/now-2026/IMG20261128124932.webp" title="上山前一起干午饭" width="80%">}}
+{{<figure src="/images/now-2026/IMG20261128143825.webp" title="秋季山谷" width="80%">}}
+{{<figure src="/images/now-2026/IMG20261128150059.webp" title="山谷茶园" width="80%">}}
+
 ### 2026-11-27
 
 - 上午 10 点到杭州，然后晚上 8 个人一起吃了顿牛肉自助餐，非常丰盛，聊了很多，感觉人活过来了。
+- 下午 14 点多，供电所打电话过来说给解决问题。
+  - 12 月回家后，发现队里变压器也换新了，家里入户电线也换了超粗的，家里电也彻底稳定了。从反馈问题到直接换变压器换线，花了两周，效率还是很高的。
+
+{{<figure src="/images/now-2026/IMG20261127141322.webp" title="给 Aspirin 带的礼物" width="80%">}}
+{{<figure src="/images/now-2026/IMG20261127192656.webp" title="烧烤聚餐" width="80%">}}
 
 ### 2026-11-26
 
 - 9 月 KubeCon 从上海回来后没出过几次门，最远的地方也只是坐我爸车去乡里拿个快递。两个多月蹲下来人都变木讷了，情绪也不对劲，无聊到受不了了。买了张火车票今天下午直奔杭州，借住 Aspirin 家，顺便让他们带我到处玩玩散散心。
+
+{{<figure src="/images/now-2026/IMG20261126173923.webp" title="刚上火车，在这躺一晚就到" width="80%">}}
+
+### 2026-11-14
+
+- 晚上 8 点多，家里 UPS 莫名其妙蜂鸣了，检查发现是家里电压低于 180V，UPS 以为断电了。由于实在低得离谱，打了电网电话反映这个事。半个多小时电工就上门来检查了，当时电压已经上升不少但仍然有 188V, 确认完我家用电功率也不高后，电工说这个事他们得反映到上级，他们处理不了，让我们等消息，就走了。
 
 ### 2026-11-12
 
@@ -93,6 +161,10 @@ comment:
       App, AWS IAM Role 等更安全的手段。
     - SSH Key 啥的其实也是，有条件最好是采用硬件密钥（一主一备）。
 
+### 2026-10-26
+
+{{<figure src="/images/now-2026/IMG20261026155152.webp" title="我的家里蹲办公室" width="80%">}}
+
 ### 2026-10-25
 
 - 因为 Kimi 的 K3.1
@@ -116,6 +188,15 @@ comment:
   Harness 这样的模型跟 Harness 能获得全球用户的喜爱，吃白饭的鲸鱼娘的二次元形象近期也火爆全网，这甚至让人有点感动，感觉这甚至是近期能在网络上感受到的为数不多的温暖了。还有近期 B 站闹鱼灾，虽然我也有点反感 AI 占领评论区的情况，但这确实也体现出了 DSH/DS 能给社会带来多少新的变化。DeepSeek 只需要一直做正确的事，自然有人会为它著书立传。这股自来水的影响力能远远超过其他公司费劲心思的营销。
 - 同时也非常期待据说在月底前要发布的 Qwen4 Flash 跟 Qwen4 27B!
 
+### 2026-10-12 - 2026-10-20
+
+- 看到 strata 作者晒 R9700 的性能后，一番纠结果断下单了一张 R9700, 第二天又下单第二张
+  - https://x.com/ryan4yin/status/2109654140767064193
+- 又买了机箱、电源，从我 PC 上拆了 96G
+  DDR5 跟板 U 下来专门给推理机用，桌面 PC 又换回老板 U 了。就这么组了台推理机，新增投入大概 3W 左右。
+
+{{<figure src="/images/now-2026/IMG20261020133438.webp" title="新组的 AI 推理机" width="80%">}}
+
 ### 2026-09-19 - 2026-10-14
 
 - 使用 deepseek 4.1 flash 疯狂迭代我的 nix-config 与 homelab 环境
@@ -131,9 +212,30 @@ comment:
   - 算上新机箱、电源、散热器，差不多花掉 3W 块钱，复用了我闲置的主板跟 CPU，从我 PC 上拆出了 48Gx2 给这台新机器用，暂时计划它完全用于推理，不跑别的。
 - 10/14 机箱到货，花了一下午时间组装新机器，但跑完测试后发现，当前版本的 Strata 跑 R9700 双卡推理效果甚至不如单卡，parallel>1 甚至跟单卡一样性能更差，完全没有 1+1>2 的效果，只能希望 Strata 作者尽量出优化好的新版本了。
 
+{{<figure src="/images/now-2026/IMG20260919073228.webp" title="9/19 雨后家门口的景色" width="80%">}}
+
+### 2026-09-14
+
+{{<figure src="/images/now-2026/IMG20260914160604.webp" title="家们口的稻田都收割了" width="80%">}}
+
 ### 2026-09-06 - 2026-09-13
 
 - 到上海参加 KubeCon China 2026, 顺便跟同事线下面基。住在咩哥家，吃了很多好吃的。
+
+{{<figure src="/images/now-2026/IMG20260907172326.webp" title="9/7 Ascend Atlas 950 SuperPoD" width="80%">}}
+{{<figure src="/images/now-2026/wx_camera_1788829616824.webp" title="9/8 Open Source for the AI Era" width="80%">}}
+{{<figure src="/images/now-2026/IMG20260908122228.webp" title="9/8 KubeCon 展厅" width="80%">}}
+{{<figure src="/images/now-2026/IMG20260908213138.webp" title="9/8 本次 KubeCon 战利品" width="80%">}}
+{{<figure src="/images/now-2026/IMG20260909144003.webp" title="9/9 Kata Sandbox 演讲" width="80%">}}
+{{<figure src="/images/now-2026/IMG20260911190501.webp" title="9/11 在羊咩羊家 4 个人一起搞吃的，很爽" width="80%">}}
+
+### 2026-08-13 - 2026-08-27
+
+{{<figure src="/images/now-2026/IMG20260827184542.webp" title="这把拼色枪，组件好多，打印了好久，拼也拼了好久" width="80%">}}
+
+{{<figure src="/images/now-2026/mmexport1787632031674.webp" title="皮筋枪模型，虽然没啥威力但是好逼真" width="80%">}}
+{{<figure src="/images/now-2026/IMG_20260819_163058.webp" title="朱雀 3 火箭微缩模型" width="80%">}}
+{{<figure src="/images/now-2026/IMG20260815100458.webp" title="一袋金鱼" width="80%">}}
 
 ### 2026-08-13
 
@@ -156,6 +258,19 @@ comment:
   AI 也很久没折腾了，公司的 codex 量大管饱，我自己买的 GLM 套餐都送给朋友用了，完全不缺 token. 再加上最近也没出啥新的能本地跑的小模型。倒是有个 minimax
   h3 视频模型跟可能快要出的 qwen3.8-27b, 但也都不太提得起兴趣。
 
+### 2026-07-14
+
+{{<figure src="/images/now-2026/IMG20260714191011.webp" title="新买的 X2D 跟旧的 Neptune 3 Pro" width="80%">}}
+{{<figure src="/images/now-2026/IMG20260714225756_BURST000_COVER.webp" title="3D 打印的叠色画，离远了看很漂亮" width="80%">}}
+
+### 2026-07-10
+
+{{<figure src="/images/now-2026/IMG20260710222054.webp" title="晚上两台 3D 打印机仍在工作" width="80%">}}
+
+### 2026-07-06
+
+{{<figure src="/images/now-2026/wx_camera_1783336646284.webp" title="3D 打印小人模型" width="80%">}}
+
 ### 2026-06-24 - 2026-06-30
 
 - 周三折腾给老打印机刷 klipper 固件并调试配置，折腾到凌晨 4 点。而且这还是在有 codex 帮我调试、写配置的情况下达成的，不然会更慢。
@@ -173,6 +288,8 @@ comment:
   - 家具收纳、电器：小号三层收纳架、大号 5 层折叠置物架、实木书柜
   - 电子设备：全球通转换插座、酷态科10号电能充mini
 - 把新买的 5 层折叠置物架放三楼了，底下一二层给 Homelab, 三层放各种 Homelab 跟 3D 打印机的工具，四层放 3D 打印耗材，最上面的五层容易落灰暂时没放啥。
+
+{{<figure src="/images/now-2026/IMG20260625193949.webp" title="6/25 我的办公桌，正在折腾 Klipper" width="80%">}}
 
 ### 2026-06-20 - 2026-06-23
 
@@ -192,10 +309,20 @@ comment:
 - 本来计划周二飞去深圳找前同事干饭，顺便去香港补办个 sim 卡，结果航班因为天气原因被取消，就买了高铁票直接回长沙了。
 - 在长沙陪乐乐呆到端午节，租房办公还是有点难受，直接回了老家。
 
+{{<figure src="/images/now-2026/IMG20260616134338.webp" title="6/16 上海和平公园" width="80%">}}
+{{<figure src="/images/now-2026/IMG20260616141310.webp" title="6/16 和平公园 - 荷花" width="80%">}}
+
 ### 2026-06-13 - 2026-06-14
 
 - 在上海参加 NixCN Conf 2605
 - 周日晚跟瓜哥还有 nobody 一起听个民乐
+
+{{<figure src="/images/now-2026/wx_camera_1781332390480.webp" title="6/13 NixCN Meetup 会场" width="80%">}}
+{{<figure src="/images/now-2026/IMG20260613153632.webp" title="6/13 被投喂了 project airi 周边" width="80%">}}
+{{<figure src="/images/now-2026/IMG20260613154418.webp" title="6/13 NixCN 会场阳台外的景色，都是老房子了" width="80%">}}
+{{<figure src="/images/now-2026/IMG20260614170730.webp" title="6/14 点都德，跟小黄瓜 nobody 一起吃的" width="80%">}}
+{{<figure src="/images/now-2026/IMG_20260614_202506.webp" title="6/14 《阎惠昌与上海民族乐团》音乐会 - 小黄瓜跟 nobody" width="80%">}}
+{{<figure src="/images/now-2026/IMG20260614210300.webp" title="6/14 《阎惠昌与上海民族乐团》音乐会" width="80%">}}
 
 ### 2026-06-05 - 2026-06-12
 
@@ -207,6 +334,18 @@ comment:
 - 6/10 上午在杭州西溪的爱康做了公司送的年度体检，6/12 出了结果，比我预期的要差不少：
   - **最核心的问题是变胖了**，体重从 21 年的 56 公斤逐年增长，到今年变成了 67.5 公斤，胖了 11 公斤，体重指数也从 21.5 涨到了 25.6。去年初到处玩也是这个水平，可找到工作后各种锻炼是瘦到了 64 公斤的。跨年后没怎么注意又胖回来了。
   - 还有一个双肾结晶，得多喝水。
+
+{{<figure src="/images/now-2026/IMG20260606095636.webp" title="6/6 这列复兴号还叫阳明号呢" width="80%">}}
+{{<figure src="/images/now-2026/IMG20260606143120.webp" title="6/6 灵隐寺的塔" width="80%">}}
+{{<figure src="/images/now-2026/IMG20260607135449.webp" title="6/7 杭州国家版本馆 - 终末地武陵城大量参考了这里的建筑设计" width="80%">}}
+{{<figure src="/images/now-2026/IMG20260607150108.webp" title="6/7 版本馆的建筑 - 很武陵城" width="80%">}}
+{{<figure src="/images/now-2026/IMG20260607152231.webp" title="6/7 玻璃幕墙与水池 - 这个也很终末地" width="80%">}}
+{{<figure src="/images/now-2026/IMG20260607153232.webp" title="6/7 池塘长廊" width="80%">}}
+{{<figure src="/images/now-2026/IMG20260607183752.webp" title="6/7 一起干了晚饭" width="80%">}}
+
+### 2026-06-01
+
+{{<figure src="/images/now-2026/IMG20260601064238.webp" title="家门口 - 清晨 - 秧苗们茁壮成长中" width="80%">}}
 
 ### 2026-05-29 - 2026-05-30
 
