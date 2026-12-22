@@ -231,6 +231,8 @@ comment:
 
 ### 2026-08-13 - 2026-08-27
 
+{{<figure src="/images/now-2026/IMG20260825185047.webp" title="8/25 家门口的稻田，快成熟了" width="80%">}}
+
 {{<figure src="/images/now-2026/IMG20260827184542.webp" title="这把拼色枪，组件好多，打印了好久，拼也拼了好久" width="80%">}}
 
 {{<figure src="/images/now-2026/mmexport1787632031674.webp" title="皮筋枪模型，虽然没啥威力但是好逼真" width="80%">}}
