@@ -209,7 +209,7 @@ DDR5 的 AI 推理机，跑了 Qwen3.8 Flash Next 等流行本地模型。
 年底又发现 [StillDeadcode/radiance](https://codeberg.org/StillDeadcode/radiance)
 这个专门为 AMD GPU 开发的推理框架，跑年底最新出的 NemoChonk Nano 95B A7B, Qwen4 35B A3B,
 Muse Glimmer 1.5
-30B 这些模型，速度都是 Straa 的五六倍，而且多路并发推理也非常强！而且这还是在我第二张卡只有 PCIe4.0x4 的情况下，等明年换张支持 P2P + 对称 PCIe 的主板可能还能再快不少。
+30B 这些模型，速度都是 Strata 的五六倍，而且多路并发推理也非常强！而且这还是在我第二张卡只有 PCIe4.0x4 的情况下，等明年换张支持 P2P + 对称 PCIe 的主板可能还能再快不少。
 
 今年真的是本地模型的春天了，上面提到的这 3 个模型在我本地跑，使用体验上跟 10 月的 Deepseek
 4.1 Flash 1017 都感觉不出太大差别了，甚至还跑得更快！
